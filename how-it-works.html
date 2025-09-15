@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Neeranjal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .step-gradient {
+            background: linear-gradient(-45deg, #3b82f6, #06b6d4, #3b82f6);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-blue-50">
+    <!-- Navigation -->
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <div class="h-8 w-8 bg-blue-500 rounded-full flex items-center justify-center mr-2">
+                        <i data-feather="droplet" class="text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-blue-600">Neeranjal</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-4">
+                        <a href="index.html" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="how-it-works.html" class="text-blue-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-blue-600">How It Works</a>
+                        <a href="#about" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#estimator" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Estimate</a>
+                        <button id="language-toggle" class="ml-4 flex items-center text-gray-600 hover:text-blue-600">
+                            <i data-feather="globe" class="w-4 h-4 mr-1"></i>
+                            English
+                        </button>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-blue-600">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="pt-32 pb-16 sm:pt-40 sm:pb-24 lg:pt-48 lg:pb-32 bg-gradient-to-r from-blue-600 to-cyan-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl" data-aos="fade-up">
+                How Rainwater Harvesting Works
+            </h1>
+            <p class="mt-6 max-w-2xl mx-auto text-xl text-blue-100" data-aos="fade-up" data-aos-delay="100">
+                A step-by-step guide to implementing effective rainwater harvesting solutions.
+            </p>
+        </div>
+    </div>
+
+    <!-- Steps Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-12">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase" data-aos="fade-up">Process</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl" data-aos="fade-up">
+                    The 5-Step Rainwater Harvesting System
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="relative">
+                    <!-- Vertical line -->
+                    <div class="hidden md:block absolute top-0 bottom-0 left-1/2 w-1 bg-blue-100 rounded-full"></div>
+                    
+                    <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-y-16 md:gap-x-8">
+                        <!-- Step 1 -->
+                        <div class="relative group" data-aos="fade-right">
+                            <div class="md:absolute md:flex md:items-center md:justify-center md:h-full md:w-10 md:-ml-10">
+                                <div class="flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 group-hover:bg-blue-200 transition-all duration-300">
+                                    <span class="text-2xl font-bold text-blue-600">1</span>
+                                </div>
+                            </div>
+                            <div class="ml-16 md:ml-0 md:pl-16">
+                                <h3 class="text-lg font-medium text-gray-900 mb-2">
+                                    Rainwater Collection
+                                </h3>
+                                <div class="flex items-center text-blue-500 mb-2">
+                                    <i data-feather="cloud-rain" class="w-4 h-4 mr-1"></i>
+                                    <span class="text-sm font-medium">From Roof Surface</span>
+                                </div>
+                                <p class="text-base text-gray-600">
+                                    Rainwater is collected from roofs of homes, buildings and other impervious surfaces. A typical rooftop can collect about 600 liters per 100 sq.ft for every 25mm of rainfall.
+                                </p>
+                                <div class="mt-4">
+                                    <img src="http://static.photos/water/640x360/10" alt="Rainwater collection" class="rounded-lg shadow-md w-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative group" data-aos="fade-left" data-aos-delay="100">
+                            <div class="md:absolute md:flex md:items-center md:justify-center md:h-full md:w-10 md:-ml-10">
+                                <div class="flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 group-hover:bg-blue-200 transition-all duration-300">
+                                    <span class="text-2xl font-bold text-blue-600">2</span>
+                                </div>
+                            </div>
+                            <div class="ml-16 md:ml-0 md:pl-16">
+                                <h3 class="text-lg font-medium text-gray-900 mb-2">
+                                    Filtration
+                                </h3>
+                                <div class="flex items-center text-blue-500 mb-2">
+                                    <i data-feather="filter" class="w-4 h-4 mr-1"></i>
+                                    <span class="text-sm font-medium">Remove Debris & Particles</span>
+                                </div>
+                                <p class="text-base text-gray-600">
+                                    Collected water passes through a filtration system to remove leaves, debris and other particulate matter. Common filters include mesh filters, charcoal filters and sand filters.
+                                </p>
+                                <div class="mt-4">
+                                    <img src="http://static.photos/water/640x360/11" alt="Filtration system" class="rounded-lg shadow-md w-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative group" data-aos="fade-right" data-aos-delay="200">
+                            <div class="md:absolute md:flex md:items-center md:justify-center md:h-full md:w-10 md:-ml-10">
+                                <div class="flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 group-hover:bg-blue-200 transition-all duration-300">
+                                    <span class="text-2xl font-bold text-blue-600">3</span>
+                                </div>
+                            </div>
+                            <div class="ml-16 md:ml-0 md:pl-16">
+                                <h3 class="text-lg font-medium text-gray-900 mb-2">
+                                    Storage or Recharge
+                                </h3>
+                                <div class="flex items-center text-blue-500 mb-2">
+                                    <i data-feather="database" class="w-4 h-4 mr-1"></i>
+                                    <span class="text-sm font-medium">Tanks or Groundwater</span>
+                                </div>
+                                <p class="text-base text-gray-600">
+                                    The clean water is either stored in tanks for later use or directed into recharge structures like pits, trenches or wells to replenish groundwater supplies.
+                                </p>
+                                <div class="mt-4">
+                                    <img src="http://static.photos/water/640x360/12" alt="Storage tanks" class="rounded-lg shadow-md w-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative group" data-aos="fade-left" data-aos-delay="300">
+                            <div class="md:absolute md:flex md:items-center md:justify-center md:h-full md:w-10 md:-ml-10">
+                                <div class="flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 group-hover:bg-blue-200 transition-all duration-300">
+                                    <span class="text-2xl font-bold text-blue-600">4</span>
+                                </div>
+                            </div>
+                            <div class="ml-16 md:ml-0 md:pl-16">
+                                <h3 class="text-lg font-medium text-gray-900 mb-2">
+                                    Treatment (If Needed)
+                                </h3>
+                                <div class="flex items-center text-blue-500 mb-2">
+                                    <i data-feather="activity" class="w-4 h-4 mr-1"></i>
+                                    <span class="text-sm font-medium">For Direct Use</span>
+                                </div>
+                                <p class="text-base text-gray-600">
+                                    For potable use, additional treatment like chlorination or UV purification may be required. Water for irrigation or groundwater recharge typically doesn't need treatment.
+                                </p>
+                                <div class="mt-4">
+                                    <img src="http://static.photos/water/640x360/13" alt="Water treatment" class="rounded-lg shadow-md w-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="relative group" data-aos="fade-right" data-aos-delay="400">
+                            <div class="md:absolute md:flex md:items-center md:justify-center md:h-full md:w-10 md:-ml-10">
+                                <div class="flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 group-hover:bg-blue-200 transition-all duration-300">
+                                    <span class="text-2xl font-bold text-blue-600">5</span>
+                                </div>
+                            </div>
+                            <div class="ml-16 md:ml-0 md:pl-16">
+                                <h3 class="text-lg font-medium text-gray-900 mb-2">
+                                    Utilization
+                                </h3>
+                                <div class="flex items-center text-blue-500 mb-2">
+                                    <i data-feather="home" class="w-4 h-4 mr-1"></i>
+                                    <span class="text-sm font-medium">Domestic or Groundwater</span>
+                                </div>
+                                <p class="text-base text-gray-600">
+                                    Harvested rainwater can be used for gardening, washing, toilet flushing or even drinking (with proper treatment). Recharged water helps maintain local groundwater levels.
+                                </p>
+                                <div class="mt-4">
+                                    <img src="http://static.photos/water/640x360/14" alt="Water utilization" class="rounded-lg shadow-md w-full">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recharge Methods -->
+    <div class="py-16 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-12">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase" data-aos="fade-up">Recharge Techniques</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl" data-aos="fade-up">
+                    Groundwater Recharge Methods
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 lg:mx-auto" data-aos="fade-up">
+                    Different techniques suitable for various soil types and available space
+                </p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                <!-- Pit Method -->
+                <div class="pt-6" data-aos="zoom-in">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 h-full shadow-lg hover:shadow-xl transition-all duration-300">
+                        <div class="-mt-6">
+                            <div class="flex items-center justify-center w-12 h-12 rounded-md bg-blue-500 text-white mx-auto">
+                                <i data-feather="box" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900 text-center">Recharge Pit</h3>
+                            <p class="mt-2 text-base text-gray-600">
+                                Ideal for: Small residential plots, areas with limited space
+                            </p>
+                            <div class="mt-4">
+                                <img src="http://static.photos/water/640x360/20" alt="Recharge pit" class="rounded-lg w-full">
+                            </div>
+                            <div class="mt-4">
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Dimensions: Typically 3-5ft diameter, 5-10ft deep</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Filled with gravel and sand for filtration</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Cost: ₹5,000 - ₹15,000 depending on size</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trench Method -->
+                <div class="pt-6" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 h-full shadow-lg hover:shadow-xl transition-all duration-300">
+                        <div class="-mt-6">
+                            <div class="flex items-center justify-center w-12 h-12 rounded-md bg-blue-500 text-white mx-auto">
+                                <i data-feather="minus" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900 text-center">Recharge Trench</h3>
+                            <p class="mt-2 text-base text-gray-600">
+                                Ideal for: Large open areas, parks, community spaces
+                            </p>
+                            <div class="mt-4">
+                                <img src="http://static.photos/water/640x360/21" alt="Recharge trench" class="rounded-lg w-full">
+                            </div>
+                            <div class="mt-4">
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Dimensions: Typically 1-2ft wide, 3-5ft deep, any length</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Lined with geotextile and filled with gravel</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Cost: ₹100-₹300 per linear foot</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shaft Method -->
+                <div class="pt-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 h-full shadow-lg hover:shadow-xl transition-all duration-300">
+                        <div class="-mt-6">
+                            <div class="flex items-center justify-center w-12 h-12 rounded-md bg-blue-500 text-white mx-auto">
+                                <i data-feather="chevrons-down" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900 text-center">Recharge Shaft</h3>
+                            <p class="mt-2 text-base text-gray-600">
+                                Ideal for: Areas with existing borewells, deep water tables
+                            </p>
+                            <div class="mt-4">
+                                <img src="http://static.photos/water/640x360/22" alt="Recharge shaft" class="rounded-lg w-full">
+                            </div>
+                            <div class="mt-4">
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Dimensions: 2-4ft diameter, up to 30m deep</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Connects directly to aquifer through permeable layers</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="flex-shrink-0 w-4 h-4 text-green-500 mt-0.5 mr-2"></i>
+                                        <span>Cost: ₹20,000 - ₹50,000 depending on depth</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="xl:grid xl:grid-cols-3 xl:gap-8">
+                <div class="space-y-8 xl:col-span-1">
+                    <div class="flex items-center">
+                        <div class="h-8 w-8 bg-blue-500 rounded-full flex items-center justify-center mr-2">
+                            <i data-feather="droplet" class="text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white">Neeranjal</span>                    
+                    </div>
+                    <p class="text-gray-300 text-base">
+                        Empowering communities through intelligent water conservation solutions.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
+                    <div class="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                                Solutions
+                            </h3>
+                            <ul class="mt-4 space-y-4">
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Rainwater Harvesting
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Groundwater Recharge
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Stormwater Management
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Water Audits
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-12 md:mt-0">
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                                Support
+                            </h3>
+                            <ul class="mt-4 space-y-4">
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Help Center
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Documentation
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Webinars
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Community
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                                Company
+                            </h3>
+                            <ul class="mt-4 space-y-4">
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        About
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Blog
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Careers
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Press
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-12 md:mt-0">
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">
+                                Legal
+                            </h3>
+                            <ul class="mt-4 space-y-4">
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Privacy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Terms
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="text-base text-gray-400 hover:text-white">
+                                        Cookie Policy
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-base text-gray-400 text-center">
+                    &copy; 2023 Neeranjal. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+        });
+    </script>
+</body>
+</html>
